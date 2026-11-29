@@ -9,7 +9,20 @@
     "geom:bbox":"28.5061,-30.69268,28.5061,-30.69268",
     "geom:latitude":-30.69268,
     "geom:longitude":28.5061,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"DC14",
+    "gn:asciiname":"Tlokoeng",
+    "gn:country_code":"ZA",
+    "gn:dem":1447,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":973527,
+    "gn:latitude":-30.69268,
+    "gn:longitude":28.5061,
+    "gn:modification_date":"2024-05-15",
+    "gn:name":"Tlokoeng",
     "gn:population":15884,
+    "gn:timezone":"Africa/Johannesburg",
     "iso:country":"ZA",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125362667 (Elundini), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 973527: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/973527"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895093151,
-    "wof:lastmodified":1795747156,
+    "wof:lastmodified":1795933271,
     "wof:name":"Tlokoeng",
     "wof:parent_id":1125362667,
     "wof:placetype":"locality",

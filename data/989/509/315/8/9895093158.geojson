@@ -9,7 +9,20 @@
     "geom:bbox":"31.14559,-25.47776,31.14559,-25.47776",
     "geom:latitude":-25.47776,
     "geom:longitude":31.14559,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"DC32",
+    "gn:asciiname":"Tekwane",
+    "gn:country_code":"ZA",
+    "gn:dem":469,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12718835,
+    "gn:latitude":-25.47776,
+    "gn:longitude":31.14559,
+    "gn:modification_date":"2024-01-18",
+    "gn:name":"Tekwane",
     "gn:population":17846,
+    "gn:timezone":"Africa/Johannesburg",
     "iso:country":"ZA",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125320713 (City of Mbombela), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12718835: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12718835"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895093158,
-    "wof:lastmodified":1795747156,
+    "wof:lastmodified":1795933271,
     "wof:name":"Tekwane",
     "wof:parent_id":1125320713,
     "wof:placetype":"locality",

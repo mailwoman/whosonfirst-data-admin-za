@@ -9,7 +9,20 @@
     "geom:bbox":"27.83925,-25.48238,27.83925,-25.48238",
     "geom:latitude":-25.48238,
     "geom:longitude":27.83925,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"DC37",
+    "gn:asciiname":"Letlhabile",
+    "gn:country_code":"ZA",
+    "gn:dem":1192,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12718846,
+    "gn:latitude":-25.48238,
+    "gn:longitude":27.83925,
+    "gn:modification_date":"2024-01-18",
+    "gn:name":"Letlhabile",
     "gn:population":49718,
+    "gn:timezone":"Africa/Johannesburg",
     "iso:country":"ZA",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125271429 (Local Municipality of Madibeng), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12718846: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12718846"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895093160,
-    "wof:lastmodified":1795747156,
+    "wof:lastmodified":1795933271,
     "wof:name":"Letlhabile",
     "wof:parent_id":1125271429,
     "wof:placetype":"locality",

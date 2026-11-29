@@ -9,7 +9,20 @@
     "geom:bbox":"30.95469,-27.38985,30.95469,-27.38985",
     "geom:latitude":-27.38985,
     "geom:longitude":30.95469,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"DC26",
+    "gn:asciiname":"Frischgewaagd",
+    "gn:country_code":"ZA",
+    "gn:dem":1047,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12718789,
+    "gn:latitude":-27.38985,
+    "gn:longitude":30.95469,
+    "gn:modification_date":"2024-01-18",
+    "gn:name":"Frischgewaagd",
     "gn:population":16192,
+    "gn:timezone":"Africa/Johannesburg",
     "iso:country":"ZA",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125285719 (eDumbe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12718789: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12718789"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895093153,
-    "wof:lastmodified":1795747156,
+    "wof:lastmodified":1795933271,
     "wof:name":"Frischgewaagd",
     "wof:parent_id":1125285719,
     "wof:placetype":"locality",
