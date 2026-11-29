@@ -9,7 +9,20 @@
     "geom:bbox":"30.82545,-26.26074,30.82545,-26.26074",
     "geom:latitude":-26.26074,
     "geom:longitude":30.82545,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"DC30",
+    "gn:asciiname":"Redhill",
+    "gn:country_code":"ZA",
+    "gn:dem":1630,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12718837,
+    "gn:latitude":-26.26074,
+    "gn:longitude":30.82545,
+    "gn:modification_date":"2024-01-18",
+    "gn:name":"Redhill",
     "gn:population":23153,
+    "gn:timezone":"Africa/Johannesburg",
     "iso:country":"ZA",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125285711 (Albert Luthuli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12718837: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12718837"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895093159,
-    "wof:lastmodified":1795747156,
+    "wof:lastmodified":1795933271,
     "wof:name":"Redhill",
     "wof:parent_id":1125285711,
     "wof:placetype":"locality",

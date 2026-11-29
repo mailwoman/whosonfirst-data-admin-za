@@ -9,7 +9,20 @@
     "geom:bbox":"30.31684,-24.58398,30.31684,-24.58398",
     "geom:latitude":-24.58398,
     "geom:longitude":30.31684,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"DC47",
+    "gn:asciiname":"Praktiseer",
+    "gn:country_code":"ZA",
+    "gn:dem":714,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12718812,
+    "gn:latitude":-24.58398,
+    "gn:longitude":30.31684,
+    "gn:modification_date":"2024-01-18",
+    "gn:name":"Praktiseer",
     "gn:population":26675,
+    "gn:timezone":"Africa/Johannesburg",
     "iso:country":"ZA",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1763143685 (Fetakgomo Tubatse), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12718812: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12718812"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895093155,
-    "wof:lastmodified":1795747156,
+    "wof:lastmodified":1795933271,
     "wof:name":"Praktiseer",
     "wof:parent_id":1763143685,
     "wof:placetype":"locality",
