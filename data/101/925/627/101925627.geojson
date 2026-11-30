@@ -14,6 +14,13 @@
     "lbl:longitude":27.995281,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 8764562: \"Diepsloot\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/8764562"
+        }
+    ],
     "mps:latitude":-25.984984,
     "mps:longitude":27.995281,
     "mz:hierarchy_label":1,
@@ -79,6 +86,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":8764562,
         "gp:id":55878304,
         "wd:id":"Q3642766"
     },
@@ -110,7 +118,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1690928049,
+    "wof:lastmodified":1796066469,
     "wof:name":"Diepsloot",
     "wof:parent_id":1108730509,
     "wof:placetype":"locality",

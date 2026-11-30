@@ -14,11 +14,26 @@
     "lbl:longitude":30.785273,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12750584: \"Nhlazatje\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12750584"
+        },
+        {
+            "citation":"GeoNames row 12750584: \"Nhlazatje\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/12750584"
+        }
+    ],
     "mps:latitude":-26.047471,
     "mps:longitude":30.785273,
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
+    "name:und_x_variant":[
+        "Nhlazatje"
+    ],
     "qs:a0":"South Africa",
     "qs:a0_lc":"ZAF",
     "qs:a1":"*",
@@ -43,6 +58,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":12750584,
         "gp:id":55880962
     },
     "wof:country":"ZA",
@@ -74,7 +90,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646704213,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nhlazatshe",
     "wof:parent_id":1125285711,
     "wof:placetype":"locality",

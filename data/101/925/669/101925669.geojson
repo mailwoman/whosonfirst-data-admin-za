@@ -14,6 +14,12 @@
     "lbl:longitude":25.524346,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8981313241826: \"298000be-e626-4d87-8d79-107c9584e6cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-26.036963,
     "mps:longitude":25.524346,
     "mz:hierarchy_label":1,
@@ -44,7 +50,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":947808,
-        "gp:id":1585116
+        "gp:id":1585116,
+        "ovtr:id":"298000be-e626-4d87-8d79-107c9584e6cd"
     },
     "wof:country":"ZA",
     "wof:geomhash":"c1b989937667ffcc689447f9f17123d1",
@@ -75,7 +82,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646705565,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tsunyane",
     "wof:parent_id":1125394933,
     "wof:placetype":"locality",

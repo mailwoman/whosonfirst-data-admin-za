@@ -26,6 +26,12 @@
     "lbl:bbox":"23.80657,-27.2361,23.84657,-27.1961",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8218351346539: \"b9c0dabc-1e7e-4306-977a-fbb6696cba2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":986660
+        "gn:id":986660,
+        "ovtr:id":"b9c0dabc-1e7e-4306-977a-fbb6696cba2d"
     },
     "wof:country":"ZA",
     "wof:geomhash":"b321404bdacac918b87a825ff6f7bfcb",
@@ -70,7 +77,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646704483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kruissar",
     "wof:parent_id":1125358577,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":29.182489,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8086423951769: \"9ceedf15-30b3-49e1-8175-f89ee71e120c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-23.561464,
     "mps:longitude":29.182489,
     "mz:hierarchy_label":1,
@@ -44,7 +50,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1002904,
-        "gp:id":1583945
+        "gp:id":1583945,
+        "ovtr:id":"9ceedf15-30b3-49e1-8175-f89ee71e120c"
     },
     "wof:country":"ZA",
     "wof:geomhash":"228e02c0b53f68b81d64f604a00e2cb5",
@@ -75,7 +82,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646703743,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gaphago",
     "wof:parent_id":1125271779,
     "wof:placetype":"locality",

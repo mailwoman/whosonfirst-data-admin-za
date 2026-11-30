@@ -28,6 +28,12 @@
     "lbl:bbox":"27.34997,-32.80613,27.38997,-32.76613",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8838499812327: \"1067ec43-48c6-400c-a3a1-5b7931ebc32c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1015810,
+        "ovtr:id":"1067ec43-48c6-400c-a3a1-5b7931ebc32c",
         "wk:page":"Braunschweig%2C_Eastern_Cape"
     },
     "wof:country":"ZA",
@@ -88,7 +95,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646702446,
+    "wof:lastmodified":1796066469,
     "wof:name":"Braunschweig",
     "wof:parent_id":1125271267,
     "wof:placetype":"locality",

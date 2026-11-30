@@ -14,6 +14,12 @@
     "lbl:longitude":30.178754,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8917725418774: \"21e5f40b-29b4-4acd-b19c-5495a5a1cf03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-23.990232,
     "mps:longitude":30.178754,
     "mz:hierarchy_label":1,
@@ -47,7 +53,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":974964,
-        "gp:id":1585218
+        "gp:id":1585218,
+        "ovtr:id":"21e5f40b-29b4-4acd-b19c-5495a5a1cf03"
     },
     "wof:country":"ZA",
     "wof:geomhash":"a346618e8c2ce78c09314ed5bfe93094",
@@ -78,7 +85,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646704323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mogoboya",
     "wof:parent_id":1125356829,
     "wof:placetype":"locality",

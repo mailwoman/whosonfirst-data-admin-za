@@ -14,6 +14,12 @@
     "lbl:longitude":29.047307,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8521759257277: \"123b6175-0c75-444f-80c0-cdd8b7c3efe5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-23.338066,
     "mps:longitude":29.047307,
     "mz:hierarchy_label":1,
@@ -45,7 +51,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1003394,
-        "gp:id":1586550
+        "gp:id":1586550,
+        "ovtr:id":"123b6175-0c75-444f-80c0-cdd8b7c3efe5"
     },
     "wof:country":"ZA",
     "wof:geomhash":"573325b0c7779876ac2b8398dfe5ab76",
@@ -76,7 +83,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646703739,
+    "wof:lastmodified":1796066469,
     "wof:name":"GaMabotha",
     "wof:parent_id":1125285693,
     "wof:placetype":"locality",

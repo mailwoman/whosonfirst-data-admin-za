@@ -28,6 +28,12 @@
     "lbl:bbox":"27.1065,-30.64179,27.1465,-30.60179",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8196045668413: \"0b623efd-030f-47ed-a0ea-83eaea5e3d5e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1012629
+        "gn:id":1012629,
+        "ovtr:id":"0b623efd-030f-47ed-a0ea-83eaea5e3d5e"
     },
     "wof:country":"ZA",
     "wof:geomhash":"9236dc5cb09300d9f8bbe913f4496158",
@@ -72,7 +79,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646705120,
+    "wof:lastmodified":1796066469,
     "wof:name":"Coville",
     "wof:parent_id":1125374093,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":30.713893,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8868677200757: \"5eabf123-63f7-4948-b254-618a3afc7c18\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-23.554762,
     "mps:longitude":30.713893,
     "mz:hierarchy_label":1,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gp:id":1586494
+        "gp:id":1586494,
+        "ovtr:id":"5eabf123-63f7-4948-b254-618a3afc7c18"
     },
     "wof:country":"ZA",
     "wof:geomhash":"b188e21911c45589156f309038b7bd4d",
@@ -74,7 +81,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646702519,
+    "wof:lastmodified":1796066469,
     "wof:name":"KaRhangani",
     "wof:parent_id":1125271313,
     "wof:placetype":"locality",

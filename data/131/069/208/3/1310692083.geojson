@@ -28,6 +28,12 @@
     "lbl:bbox":"16.75722,-28.44722,16.79722,-28.40722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8781266887997: \"237969ea-53a2-4f5b-97f4-1268d01da72f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11204625
+        "gn:id":11204625,
+        "ovtr:id":"237969ea-53a2-4f5b-97f4-1268d01da72f"
     },
     "wof:country":"ZA",
     "wof:geomhash":"76b7a0898436cc7a77c98de78bf334c1",
@@ -84,7 +91,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646702313,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sanddrif",
     "wof:parent_id":1125271157,
     "wof:placetype":"locality",

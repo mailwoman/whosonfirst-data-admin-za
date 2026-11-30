@@ -28,6 +28,12 @@
     "lbl:bbox":"25.50059,-26.41337,25.54059,-26.37337",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8693261520348: \"6b7261d6-a573-4743-86e1-c65f730ad85d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1009019
+        "gn:id":1009019,
+        "ovtr:id":"6b7261d6-a573-4743-86e1-c65f730ad85d"
     },
     "wof:country":"ZA",
     "wof:geomhash":"4af1ebb03e1cffa624696ac0761712cc",
@@ -78,7 +85,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646705881,
+    "wof:lastmodified":1796066469,
     "wof:name":"Doornlaagte",
     "wof:parent_id":1125421545,
     "wof:placetype":"locality",

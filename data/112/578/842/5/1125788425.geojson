@@ -16,6 +16,13 @@
     "lbl:longitude":31.257476,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11204552: \"Mkhuhlu\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11204552"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +59,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11204552,
         "gp:id":55881098,
         "qs_pg:id":1199356
     },
@@ -85,7 +93,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646701424,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mkhuhlu",
     "wof:parent_id":1125320713,
     "wof:placetype":"locality",

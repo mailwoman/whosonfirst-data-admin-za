@@ -14,6 +14,12 @@
     "lbl:longitude":30.674532,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8955966791056: \"de1d51e1-9eba-4358-bbb9-4cafa0aad641\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-23.086783,
     "mps:longitude":30.674532,
     "mz:hierarchy_label":1,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gp:id":55881205
+        "gp:id":55881205,
+        "ovtr:id":"de1d51e1-9eba-4358-bbb9-4cafa0aad641"
     },
     "wof:country":"ZA",
     "wof:geomhash":"4021614be4630056bbb96f76438d6855",
@@ -74,7 +81,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646706079,
+    "wof:lastmodified":1796066469,
     "wof:name":"KaMphambo",
     "wof:parent_id":1763143681,
     "wof:placetype":"locality",

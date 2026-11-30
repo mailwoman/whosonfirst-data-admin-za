@@ -22,6 +22,13 @@
     "lbl:latitude":-28.453644,
     "lbl:longitude":30.717503,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 972062: \"geonameid=972062 name=KwaZulu-Natal feature=A.ADM1 country=ZA admin1=02 latitude=-29 longitude=30 population=12818479 alternatenames contains 'KZN'\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/972062"
+        }
+    ],
     "meso:name_local":"Kwazulu-Natal",
     "mps:latitude":-28.442293,
     "mps:longitude":30.735762,
@@ -313,7 +320,8 @@
         "\u041a\u0432\u0430\u0437\u0443\u043b\u0443-\u041d\u0430\u0442\u0430\u043b\u044c"
     ],
     "name:und_x_variant":[
-        "Natal"
+        "Natal",
+        "KZN"
     ],
     "name:urd_x_preferred":[
         "\u06a9\u0648\u0627\u0632\u0648\u0644\u0648 \u0646\u0627\u062a\u0627\u0644"
@@ -495,7 +503,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1695884613,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kwazulu-Natal",
     "wof:parent_id":85633813,
     "wof:placetype":"region",

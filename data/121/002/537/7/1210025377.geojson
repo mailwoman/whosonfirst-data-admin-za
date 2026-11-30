@@ -28,6 +28,12 @@
     "lbl:bbox":"32.40386,-28.42651,32.44386,-28.38651",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8169333391903: \"b710f833-84ae-451b-8d28-1f2072daac38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":979131
+        "gn:id":979131,
+        "ovtr:id":"b710f833-84ae-451b-8d28-1f2072daac38"
     },
     "wof:country":"ZA",
     "wof:geomhash":"c4b2bd70b0c8cb7e170bc2502307d7cc",
@@ -76,7 +83,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646703592,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maphelana",
     "wof:parent_id":1125271637,
     "wof:placetype":"locality",

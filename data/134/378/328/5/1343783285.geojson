@@ -28,6 +28,12 @@
     "lbl:bbox":"30.80292,-26.07501,30.84292,-26.03501",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8845632370276: \"a29a84eb-abcb-42f2-a741-8c2af0742541\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11204240
+        "gn:id":11204240,
+        "ovtr:id":"a29a84eb-abcb-42f2-a741-8c2af0742541"
     },
     "wof:country":"ZA",
     "wof:geomhash":"7a93def79404bb8b33ebb0c2d54a42ed",
@@ -72,7 +79,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646704209,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lukwatini",
     "wof:parent_id":1125285711,
     "wof:placetype":"locality",

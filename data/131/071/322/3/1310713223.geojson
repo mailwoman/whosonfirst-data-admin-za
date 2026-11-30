@@ -28,6 +28,12 @@
     "lbl:bbox":"27.85412,-28.92089,27.89412,-28.88089",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8580240595246: \"1447897f-4a39-4fc0-9540-7facab5777f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8629687
+        "gn:id":8629687,
+        "ovtr:id":"1447897f-4a39-4fc0-9540-7facab5777f8"
     },
     "wof:country":"ZA",
     "wof:geomhash":"494a9eb37dc4bceba2a5bac8a287fc62",
@@ -72,7 +79,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646704281,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meoheleng",
     "wof:parent_id":1125356791,
     "wof:placetype":"locality",

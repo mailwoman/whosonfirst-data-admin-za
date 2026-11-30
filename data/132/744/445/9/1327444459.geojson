@@ -28,6 +28,12 @@
     "lbl:bbox":"30.55854,-28.16887,30.59854,-28.12887",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8151828164635: \"0854b6e0-5c87-4657-a5c1-6ae5d819f55a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":975540
+        "gn:id":975540,
+        "ovtr:id":"0854b6e0-5c87-4657-a5c1-6ae5d819f55a"
     },
     "wof:country":"ZA",
     "wof:geomhash":"c60c73114c616421c4a8dbf6403d8bad",
@@ -72,7 +79,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646704304,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mkonjane",
     "wof:parent_id":1125356809,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"19.08,-33.63667,19.12,-33.59667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8894029661390: \"7d49d6ce-7c7b-49b0-bcc8-93b7b703770f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3370285
+        "gn:id":3370285,
+        "ovtr:id":"7d49d6ce-7c7b-49b0-bcc8-93b7b703770f"
     },
     "wof:country":"ZA",
     "wof:geomhash":"37cf38af4eaf6ff2ea0d0a0955ceef2f",
@@ -73,7 +80,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646702564,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bain's Kloof",
     "wof:parent_id":1125271361,
     "wof:placetype":"locality",

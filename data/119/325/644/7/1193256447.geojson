@@ -26,6 +26,12 @@
     "lbl:bbox":"17.83201,-31.0634,17.87201,-31.0234",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8042055028341: \"0f5bb228-0550-4deb-a277-3f908d5ddc78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3364555
+        "gn:id":3364555,
+        "ovtr:id":"0f5bb228-0550-4deb-a277-3f908d5ddc78"
     },
     "wof:country":"ZA",
     "wof:geomhash":"78e45a25f574dfd76b238813cde3b411",
@@ -70,7 +77,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646705129,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lepelfontein Nedersetting",
     "wof:parent_id":1125374101,
     "wof:placetype":"locality",

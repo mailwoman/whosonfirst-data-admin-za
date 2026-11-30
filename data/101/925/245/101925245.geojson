@@ -14,6 +14,12 @@
     "lbl:longitude":27.851377,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8508967696262: \"29a2f82f-c6a6-4b75-b90d-568acaacead5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-25.430406,
     "mps:longitude":27.851377,
     "mz:hierarchy_label":1,
@@ -44,7 +50,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":980930,
-        "gp:id":1584143
+        "gp:id":1584143,
+        "ovtr:id":"29a2f82f-c6a6-4b75-b90d-568acaacead5"
     },
     "wof:country":"ZA",
     "wof:geomhash":"195f2d3ab691f53a0d19487c6b484ddf",
@@ -75,7 +82,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646703288,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maboloko",
     "wof:parent_id":1125271429,
     "wof:placetype":"locality",

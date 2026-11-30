@@ -28,6 +28,12 @@
     "lbl:bbox":"27.88477,-25.19254,27.92477,-25.15254",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8074911466389: \"83c4c882-d4ac-41e3-ae3f-9cdd5b5a3017\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1003484
+        "gn:id":1003484,
+        "ovtr:id":"83c4c882-d4ac-41e3-ae3f-9cdd5b5a3017"
     },
     "wof:country":"ZA",
     "wof:geomhash":"c03f287166029ac02ee09335b13876a2",
@@ -72,7 +79,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646702487,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ga-Habedi",
     "wof:parent_id":1125271297,
     "wof:placetype":"locality",

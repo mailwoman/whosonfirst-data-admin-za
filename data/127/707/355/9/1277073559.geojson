@@ -28,6 +28,12 @@
     "lbl:bbox":"27.51301,-30.43611,27.55301,-30.39611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8630505260016: \"67fd2958-05be-4018-a8d4-dc6d4032a840\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":955360
+        "gn:id":955360,
+        "ovtr:id":"67fd2958-05be-4018-a8d4-dc6d4032a840"
     },
     "wof:country":"ZA",
     "wof:geomhash":"2660a806e4b01b7aa1e095b14f665ff7",
@@ -72,7 +79,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646705123,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sitoromo",
     "wof:parent_id":1125374093,
     "wof:placetype":"locality",

@@ -14,6 +14,13 @@
     "lbl:longitude":27.079687,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12718757: \"Phomolong\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12718757"
+        }
+    ],
     "mps:latitude":-28.016252,
     "mps:longitude":27.079687,
     "mz:hierarchy_label":1,
@@ -43,6 +50,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":12718757,
         "gp:id":55879793
     },
     "wof:country":"ZA",
@@ -74,7 +82,7 @@
         "ven",
         "nbl"
     ],
-    "wof:lastmodified":1646704551,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phomolong",
     "wof:parent_id":1125358631,
     "wof:placetype":"locality",
